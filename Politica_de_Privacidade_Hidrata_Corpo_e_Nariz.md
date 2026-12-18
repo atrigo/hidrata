@@ -126,9 +126,9 @@ Recomenda-se que os utilizadores consultem periodicamente esta Política de Priv
 
 Para qualquer questão, esclarecimento ou informação adicional relacionada com esta Política de Privacidade ou com a aplicação «Hidrata Corpo e Nariz», poderá contactar o responsável através dos seguintes dados:
 
-**Responsável pela aplicação:** [Nome do responsável]
+**Responsável pela aplicação:** Antonio Trigo
 
-**Endereço de correio eletrónico:** [Email de contacto]
+**Endereço de correio eletrónico:** antonio.trigo@gmail.com
 
 **País:** Portugal
 
